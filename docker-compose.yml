@@ -30,7 +30,7 @@ services:
       NODE_ENV: production
       TZ: America/Bogota
       PORT: 3005
-      DB_HOST: mysql
+      DB_HOST: merco-mysql  # nombre único: "mysql" a secas choca con otros stacks en dokploy-network
       DB_PORT: 3306
       DB_NAME: merco_db
       DB_USER: merco_user
